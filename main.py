@@ -5,9 +5,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Dearest colleague, please don't hover behind me clutching your "
-    "Tupperware: your hopeful stare won't hurry my soup, it's just "
-    "seasoning it with anxiety."
+    "Thank you ever so much for not hovering at the microwave, Tupperware "
+    "in hand: your hopeful stare won't hurry my soup, it's just seasoning "
+    "it with anxiety."
 )
 
 
